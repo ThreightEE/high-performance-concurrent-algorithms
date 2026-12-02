@@ -233,12 +233,15 @@ erDiagram
 ## Mathematical & Complexity Formulation
 
 **K-Means Objective & Parallel Complexity:**  
+
 $$ \text{argmin}_{\mathbf{S}} \sum_{c=1}^{k} \sum_{\mathbf{x}_i \in S_c} \lVert \mathbf{x}_i - \boldsymbol{\mu}_c \rVert_2^2, \qquad T_{\text{par}} = \mathcal{O}\left(\frac{I \cdot N \cdot K}{P} + I \cdot K\right) $$
 
 **Floyd-Warshall Recurrence:**  
+
 $$ d_{i,j}^{(k)} = \min\left(d_{i,j}^{(k-1)}, \; d_{i,k}^{(k-1)} + d_{k,j}^{(k-1)}\right) $$
 
 **Amdahl's Law Parallel Fraction:**  
+
 $$ S(P) = \frac{1}{(1 - P_{\text{frac}}) + \frac{P_{\text{frac}}}{P}} \implies P_{\text{frac}} = \frac{S(P) - 1}{S(P) \cdot (1 - \frac{1}{P})} $$
 
 ---
