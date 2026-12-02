@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  hpc-benchmark:
+    build: .
+    container_name: concurrent-algorithms-benchmark
+    # Docker shares all CPU cores with the container. 
+    # Go runtime inside will detect the cores to run the Goroutines.
